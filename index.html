@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html class="light" lang="en" style="">
+
+<head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <title>INNATURE - Transform Your Sleep</title>
+        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+                rel="stylesheet">
+        <link href="https://fonts.googleapis.com" rel="preconnect">
+        <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+        <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&amp;display=swap"
+                rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+                rel="stylesheet">
+        <script id="tailwind-config">
+                tailwind.config = {
+                        darkMode: "class",
+                        theme: {
+                                extend: {
+                                        "colors": {
+                                                "on-primary-container": "#ccc592",
+                                                "inverse-on-surface": "#f5f0ea",
+                                                "surface-container-high": "#ece7e1",
+                                                "background": "#fef9f2",
+                                                "surface-tint": "#646035",
+                                                "on-tertiary": "#ffffff",
+                                                "surface-container-highest": "#e7e2dc",
+                                                "on-secondary-container": "#5f6731",
+                                                "primary-fixed-dim": "#cec894",
+                                                "on-surface": "#1d1b18",
+                                                "error-container": "#ffdad6",
+                                                "on-error": "#ffffff",
+                                                "on-surface-variant": "#49473c",
+                                                "tertiary-fixed": "#ffdcc7",
+                                                "tertiary-container": "#813e00",
+                                                "surface-container-lowest": "#ffffff",
+                                                "outline-variant": "#cbc6b8",
+                                                "error": "#ba1a1a",
+                                                "primary-container": "#565229",
+                                                "secondary-fixed": "#dfe8a5",
+                                                "surface-container-low": "#f8f3ed",
+                                                "primary-fixed": "#ebe4af",
+                                                "moss-light": "#B8BF91",
+                                                "on-secondary": "#ffffff",
+                                                "surface-container": "#f2ede7",
+                                                "on-primary": "#ffffff",
+                                                "inverse-primary": "#cec894",
+                                                "secondary-fixed-dim": "#c3cc8b",
+                                                "on-primary-fixed-variant": "#4c4820",
+                                                "outline": "#7a776a",
+                                                "tertiary-fixed-dim": "#ffb786",
+                                                "surface-bright": "#fef9f2",
+                                                "on-secondary-fixed-variant": "#434b17",
+                                                "on-background": "#1d1b18",
+                                                "surface-dim": "#ded9d3",
+                                                "on-primary-fixed": "#1f1c00",
+                                                "deep-forest": "#3E3B1E",
+                                                "surface": "#fef9f2",
+                                                "tertiary": "#5e2c00",
+                                                "secondary": "#5b632d",
+                                                "on-secondary-fixed": "#191e00",
+                                                "on-tertiary-fixed": "#311300",
+                                                "on-tertiary-fixed-variant": "#723600",
+                                                "inverse-surface": "#32302c",
+                                                "on-tertiary-container": "#ffb27f",
+                                                "surface-variant": "#e7e2dc",
+                                                "secondary-container": "#dce6a2",
+                                                "on-error-container": "#93000a",
+                                                "primary": "#3e3b14",
+                                                "bone-white": "#F4F4F4"
+                                        },
+                                        "borderRadius": {
+                                                "DEFAULT": "0.125rem",
+                                                "lg": "0.25rem",
+                                                "xl": "0.5rem",
+                                                "full": "0.75rem"
+                                        },
+                                        "spacing": {
+                                                "unit": "8px",
+                                                "margin-mobile": "16px",
+                                                "gutter": "24px",
+                                                "section-gap": "120px",
+                                                "container-max": "1280px",
+                                                "margin-desktop": "64px"
+                                        },
+                                        "fontFamily": {
+                                                "headline-md": [
+                                                        "\"Source Serif 4\""
+                                                ],
+                                                "display-lg": [
+                                                        "\"Source Serif 4\""
+                                                ],
+                                                "headline-lg-mobile": [
+                                                        "\"Source Serif 4\""
+                                                ],
+                                                "headline-lg": [
+                                                        "\"Source Serif 4\""
+                                                ],
+                                                "body-md": [
+                                                        "Archivo Narrow"
+                                                ],
+                                                "body-lg": [
+                                                        "Archivo Narrow"
+                                                ],
+                                                "label-caps": [
+                                                        "Archivo Narrow"
+                                                ],
+                                                "button": [
+                                                        "Archivo Narrow"
+                                                ]
+                                        },
+                                        "fontSize": {
+                                                "headline-md": [
+                                                        "28px",
+                                                        {
+                                                                "lineHeight": "36px",
+                                                                "fontWeight": "400"
+                                                        }
+                                                ],
+                                                "display-lg": [
+                                                        "64px",
+                                                        {
+                                                                "lineHeight": "72px",
+                                                                "letterSpacing": "-0.02em",
+                                                                "fontWeight": "300"
+                                                        }
+                                                ],
+                                                "headline-lg-mobile": [
+                                                        "32px",
+                                                        {
+                                                                "lineHeight": "40px",
+                                                                "fontWeight": "400"
+                                                        }
+                                                ],
+                                                "headline-lg": [
+                                                        "40px",
+                                                        {
+                                                                "lineHeight": "48px",
+                                                                "fontWeight": "400"
+                                                        }
+                                                ],
+                                                "body-md": [
+                                                        "16px",
+                                                        {
+                                                                "lineHeight": "24px",
+                                                                "fontWeight": "400"
+                                                        }
+                                                ],
+                                                "body-lg": [
+                                                        "20px",
+                                                        {
+                                                                "lineHeight": "30px",
+                                                                "fontWeight": "400"
+                                                        }
+                                                ],
+                                                "label-caps": [
+                                                        "12px",
+                                                        {
+                                                                "lineHeight": "16px",
+                                                                "letterSpacing": "0.1em",
+                                                                "fontWeight": "600"
+                                                        }
+                                                ],
+                                                "button": [
+                                                        "14px",
+                                                        {
+                                                                "lineHeight": "20px",
+                                                                "letterSpacing": "0.05em",
+                                                                "fontWeight": "600"
+                                                        }
+                                                ]
+                                        }
+                                },
+                        },
+                }
+        </script>
+        <style>
+                .texture-overlay {
+                        position: absolute;
+                        inset: 0;
+                        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+                        pointer-events: none;
+                        z-index: 10;
+                }
+        </style>
+</head>
+
+<body class="bg-surface-container text-on-surface font-body-md antialiased relative min-h-screen flex flex-col">
+        <!-- TopNavBar (Derived from JSON) -->
+        <header class="sticky top-0 z-50 bg-primary-container border-b border-outline-variant">
+                <div
+                        class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-unit max-w-container-max mx-auto">
+                        <div class="flex items-center">
+                                <a aria-label="Home" class="block" href="/">
+                                        <img alt="ORGANIC ETHOS" class="h-10 w-auto object-contain brightness-0 invert"
+                                                src="https://lh3.googleusercontent.com/aida/AP1WRLtR3X_f2gCWuMRne0u7uNkPREoQSWxztftaxzkDfRF2qxxFmjsxTQPWoIoKtnVzTg5fAzKPw92uqcF1dPGSAwrb4i1jvWpNi9EYt1ytvq5vQHErYacR8f_UPh35GjCW5_LF7uYlQkt_J_nmzIcVMM4z-8SZ-wMfimRTs1ZPQxC2hEnrxVZNr2bOVpguRx_NKxdMkj1gCUeQUgGnXAXZ2EnNsD5xqhLvUlmM57glEVKN2xWqIhl14-ZwDPt5">
+                                </a>
+                        </div>
+                        <nav class="hidden md:flex items-center space-x-gutter">
+                                <a class="text-bone-white hover:text-secondary transition-colors duration-300 font-label-caps text-label-caps"
+                                        href="#">Mattresses</a>
+                                <a class="text-bone-white hover:text-secondary transition-colors duration-300 font-label-caps text-label-caps"
+                                        href="#">Bedding</a>
+                                <a class="text-bone-white hover:text-secondary transition-colors duration-300 font-label-caps text-label-caps"
+                                        href="#">Furniture</a>
+                                <a class="text-bone-white hover:text-secondary transition-colors duration-300 font-label-caps text-label-caps"
+                                        href="#">Showrooms</a>
+                                <a class="text-bone-white hover:text-secondary transition-colors duration-300 font-label-caps text-label-caps"
+                                        href="#">About</a>
+                        </nav>
+                        <div class="flex items-center space-x-4">
+                                <button aria-label="Search"
+                                        class="text-bone-white hover:text-secondary transition-colors duration-300 scale-95 duration-150 ease-in-out">
+                                        <span class="material-symbols-outlined"
+                                                style="font-variation-settings: &quot;FILL&quot; 0;">search</span>
+                                </button>
+                                <button aria-label="Account"
+                                        class="text-bone-white hover:text-secondary transition-colors duration-300 scale-95 duration-150 ease-in-out">
+                                        <span class="material-symbols-outlined"
+                                                style="font-variation-settings: &quot;FILL&quot; 0;">person</span>
+                                </button>
+                                <button aria-label="Cart"
+                                        class="text-bone-white hover:text-secondary transition-colors duration-300 scale-95 duration-150 ease-in-out">
+                                        <span class="material-symbols-outlined"
+                                                style="font-variation-settings: &quot;FILL&quot; 0;">shopping_bag</span>
+                                </button>
+                        </div>
+                </div>
+        </header>
+        <main>
+                <!-- Hero Section -->
+                <section class="relative bg-surface-container-low min-h-[80vh] overflow-hidden">
+                        <div class="texture-overlay"></div>
+                        <div class="absolute inset-0 z-0"><img alt="Premium organic cotton bedding"
+                                        class="w-full h-full object-cover"
+                                        src="https://lh3.googleusercontent.com/aida/AP1WRLuQDAyhp7vts58okjYG_vRJ23KZj8JZfAwDDisIRm0YmkuKyjgno2SszVk1eMborPGaFsR-DPgraoYgfB-5ParFjiLT9FvoojdiIMXJpIGJ9s1ADyienSz2lY_c_Qu7sKg0ourkMwFFO-HAsQVsTNI-FRU8I4ZsQJE0d4GtoMPzXw1Q1eDKsft-7_4y-XAEypNBBJ6hCqwbF8N0AYXHVC9MGlzErvnOchh3_fEIAWSCm3eAHbTSBFv53eA">
+                                <div class="absolute inset-0 bg-black/20"></div>
+                        </div>
+                        <div
+                                class="relative z-20 flex flex-col items-center justify-center min-h-[80vh] max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+                                <div class="max-w-3xl">
+                                        <h1
+                                                class="font-display-lg text-display-lg md:text-display-lg text-white mb-6 drop-shadow-md">
+                                                Transform Your Sleep - Transform Your Life.</h1>
+                                        <p class="font-body-lg text-bone-white mb-8 drop-shadow-sm">INNATURE Organic
+                                                Latex Mattresses tailored to your unique needs. Sleep, breathe, and live
+                                                surrounded by the purity of organic materials.</p><a
+                                                class="inline-block bg-deep-forest text-bone-white font-button text-button py-4 px-10 rounded hover:bg-primary transition-colors duration-300 uppercase tracking-widest shadow-lg"
+                                                href="#">Shop Mattresses</a>
+                                </div>
+                        </div>
+                        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-30 flex space-x-3"><button
+                                        aria-label="Go to slide 1"
+                                        class="w-3 h-3 rounded-full bg-white"></button><button
+                                        aria-label="Go to slide 2"
+                                        class="w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-colors"></button><button
+                                        aria-label="Go to slide 3"
+                                        class="w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-colors"></button><button
+                                        aria-label="Go to slide 4"
+                                        class="w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-colors"></button>
+                        </div><button
+                                class="absolute left-4 top-1/2 -translate-y-1/2 z-30 p-2 text-white hover:text-bone-white transition-colors hidden md:block"><span
+                                        class="material-symbols-outlined text-4xl">chevron_left</span></button><button
+                                class="absolute right-4 top-1/2 -translate-y-1/2 z-30 p-2 text-white hover:text-bone-white transition-colors hidden md:block"><span
+                                        class="material-symbols-outlined text-4xl">chevron_right</span></button>
+                </section>
+                <section class="bg-surface-container-low border-b border-outline-variant py-16"
+                        style="background-color: rgb(243, 238, 228);">
+                        <div
+                                class="max-w-4xl mx-auto px-margin-mobile md:px-margin-desktop text-center flex flex-col gap-4">
+                                <span class="block font-label-caps text-[10px] uppercase tracking-[0.4em]"
+                                        style="color: rgb(90, 96, 48);">REST THE WAY NATURE INTENDED</span>
+                                <h2 class="font-display-lg text-headline-md md:text-headline-lg leading-tight"
+                                        style="color: rgb(48, 54, 21);">Sleep, breathe, and live surrounded by the
+                                        purity of organic materials and the beauty of handmade quality.</h2>
+                                <p class="font-body-lg text-lg" style="color: rgb(48, 54, 21);">No chemicals. No
+                                        synthetics. Just pure, honest comfort made in New Zealand.</p>
+                        </div>
+                </section>
+                <!-- Category Grid -->
+                <!-- Our Customer Favourites -->
+                <section class="py-16 bg-surface">
+                        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                                <div class="text-center mb-12">
+                                        <h2
+                                                class="font-display-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+                                                Create your healthy bed</h2>
+                                        <p class="font-body-md text-on-surface-variant max-w-2xl mx-auto">Explore our
+                                                range of handcrafted, 100% natural sleep solutions.</p>
+                                </div>
+                                <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+                                        <!-- Organic Baby Mattresses -->
+                                        <a class="group flex flex-col items-center text-center gap-4" href="#">
+                                                <div
+                                                        class="aspect-square w-full overflow-hidden rounded-sm bg-surface-container-low border border-outline-variant group-hover:border-primary transition-colors duration-300">
+                                                        <img alt="Organic Baby Mattresses"
+                                                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf7EuaYmGlzjlKL_9KtpKZuo4lu2V_twypwt-kXpgZ-4l88YZu5jmHITkbJqVSEDKf7_nt_eUBVc6hRedH2-IBjAm9WcfVHp0oRFzhVDKT6KghSKoguI-kF2zLHXt-idlpLCrkudl9gQfqguD-pMJGviRImfCvLfQDWXCynE9J_5y3lSzx2AgXH1eXN7myEd9_wibko-JSDuKdQluqSbU28pYWnOKpLCWQbAommUuXWqpdj_TPCmvpCr4BAlVmqbDfWjc">
+                                                </div>
+                                                <h3
+                                                        class="font-headline-md text-lg text-primary group-hover:text-secondary transition-colors">
+                                                        Organic Baby Mattresses</h3>
+                                        </a>
+                                        <!-- Organic Childrens Mattresses -->
+                                        <a class="group flex flex-col items-center text-center gap-4" href="#">
+                                                <div
+                                                        class="aspect-square w-full overflow-hidden rounded-sm bg-surface-container-low border border-outline-variant group-hover:border-primary transition-colors duration-300">
+                                                        <img alt="Organic Childrens Mattresses"
+                                                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFCL1Dy90te_E11bOOpAmvoliMx3Ogj86ZTLfQomiLHSNjE5T6CZkhO-sQ4xbEwiE4evW62s-YjyLflkhdA3AmlaK6wkhnJY_qFUYtDihnFAcHLYVPVDIfUX-qU3ubDcCG7TVTkPHsQGFQ443dj5RoMhPXFT-uH9hiq8qDSpq0hg5O_y0fej3jLV28r5JHoUVGM28Za8BjJ6wqjPkYZ_fLbyOmPLJ6mkf9SNCuHCIgw8mfRO8pa3apEysrNF-dik21TH4">
+                                                </div>
+                                                <h3
+                                                        class="font-headline-md text-lg text-primary group-hover:text-secondary transition-colors">
+                                                        Organic Childrens Mattresses</h3>
+                                        </a>
+                                        <!-- Organic Latex Mattresses -->
+                                        <a class="group flex flex-col items-center text-center gap-4" href="#">
+                                                <div
+                                                        class="aspect-square w-full overflow-hidden rounded-sm bg-surface-container-low border border-outline-variant group-hover:border-primary transition-colors duration-300">
+                                                        <img alt="Organic Latex Mattresses"
+                                                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2mkeAQmxreCcij3vAKq5z_NTZHEUvrvp2CU7JNTBlvVSQ9X6W80FW9TN7DdvDiyYcRef_k0DLiqks9xvoHVAyu_zaGL7W4RfaT2OBuCvB4AO78TEYjadGoYkCbV2WMg61tQUzebItsymCsrfmcT-uHUAa7lhN8i9VCF_GlTpDO4Agpy8utl3Ba4rK3z-gahvB654qs96ZDYQlYG9qmMLc9R6Rp0ETEdnZ-gT_M79Vq002HUSPFgmLCAmIszuSteqRmP0">
+                                                </div>
+                                                <h3
+                                                        class="font-headline-md text-lg text-primary group-hover:text-secondary transition-colors">
+                                                        Organic Latex Mattresses</h3>
+                                        </a>
+                                        <!-- Timber Slat Bedframes & Bases -->
+                                        <a class="group flex flex-col items-center text-center gap-4" href="#">
+                                                <div
+                                                        class="aspect-square w-full overflow-hidden rounded-sm bg-surface-container-low border border-outline-variant group-hover:border-primary transition-colors duration-300">
+                                                        <img alt="Timber Slat Bedframes &amp; Bases"
+                                                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdlo1ZP2JxTUqMjNIoh2_XtIdjVaG8eSfbrL2Iw-7ijPJnmESErNeKeNx1YCJMaOxOWZinHjTWrZ3qoYvW3nO6bSxfhuo2ZKpiKkKuB24zmlhgKsn4j8ttTSW2b5Nab-PoHVBWTS6LmbyEB91iQuTj1jdqcAdtRjYsW1Q05eegtZtTYpgxYXp_LW8dE8pVc6mBRDl5vHXy3yTCHcudJukHLdYjYrtDViO3DrQHhTwlA48-HY2qyaZxMS32HSUVUbLow6E">
+                                                </div>
+                                                <h3
+                                                        class="font-headline-md text-lg text-primary group-hover:text-secondary transition-colors">
+                                                        Timber Slat Bedframes &amp; Bases</h3>
+                                        </a>
+                                        <!-- Futon Sofa Beds -->
+                                        <a class="group flex flex-col items-center text-center gap-4" href="#">
+                                                <div
+                                                        class="aspect-square w-full overflow-hidden rounded-sm bg-surface-container-low border border-outline-variant group-hover:border-primary transition-colors duration-300">
+                                                        <img alt="Futon Sofa Beds"
+                                                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuClerSUIgmYhpixTTiHYaeBjtFJJdHK3Aa4QJ4uwxQlt8PlZ5AHEC_uXqIg4QEfK82dOpXTfNl_IvV_9lP8rmj4ODh7nrNNsb9ZFuY2-dmzqhRc__-m3g1mZh4oV688NhyUp14kn83VJ30a78EQQpug5Ysc565YZHrRAoJZ5NysG0lYOifVdP8J8GaczIs4LreX3_kHuiabqySw-tAQwXo3IOwOGQyOhF2EoXA0KNWpjxiNI_8VZNMbkQ_DP8T4aikaenc">
+                                                </div>
+                                                <h3
+                                                        class="font-headline-md text-lg text-primary group-hover:text-secondary transition-colors">
+                                                        Futon Sofa Beds</h3>
+                                        </a>
+                                        <!-- Pillows -->
+                                        <a class="group flex flex-col items-center text-center gap-4" href="#">
+                                                <div
+                                                        class="aspect-square w-full overflow-hidden rounded-sm bg-surface-container-low border border-outline-variant group-hover:border-primary transition-colors duration-300">
+                                                        <img alt="Pillows"
+                                                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy2HRUIldzPglP0Ud-GDIYlGAOZ3au7UEUm1NDEuAx18yQK6kCHW-YoGnZB3qdxODgEqb2czD8eqP-0A09Zrs5F6hHHnNFI6cgB3_WGhuV4Wpq7ct3H4PgBVDLsecx_gvh-aRh2sjODHdNmsJjd02FUd5WkIL2Y5hTOErT1OukIqn6GfF3KDdJ_9bwhvuzQb8b3FGx4DR8YVIo7ofwXcEkcrFYgJbqv8rkkbKiDR5EhnZdDG7_8Au9kqWlCAIhYWh8AWM">
+                                                </div>
+                                                <h3
+                                                        class="font-headline-md text-lg text-primary group-hover:text-secondary transition-colors">
+                                                        Pillows</h3>
+                                        </a>
+                                        <!-- Bedding -->
+                                        <a class="group flex flex-col items-center text-center gap-4" href="#">
+                                                <div
+                                                        class="aspect-square w-full overflow-hidden rounded-sm bg-surface-container-low border border-outline-variant group-hover:border-primary transition-colors duration-300">
+                                                        <img alt="Bedding"
+                                                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBNdg8AfMPgORVVHpP-haTnLnQaaLzngGKUPFY7OYZ67E31UDcQvHRiS5vSP63H--jd9sEL7-iwFt_X41B3FBx5fw78Ccezz2kSMMmNcTx_v4XumO7fOg94880UxDzzAMYhVOFRYjZhEyAZUPHSozAHjf55YLZn8lBIs0v5UO0qaBiNTrWiz9WGcz0Bgi8GcV79pgKEXkFkhnTSjXZ83oqV0apBREwjcnBZAcajd7vYxXpozBs2jHpW4C02NvaGrYX0Xc">
+                                                </div>
+                                                <h3
+                                                        class="font-headline-md text-lg text-primary group-hover:text-secondary transition-colors">
+                                                        Bedding</h3>
+                                        </a>
+                                        <!-- NZ Custom Solid Timber Bedroom Furniture -->
+                                        <a class="group flex flex-col items-center text-center gap-4" href="#">
+                                                <div
+                                                        class="aspect-square w-full overflow-hidden rounded-sm bg-surface-container-low border border-outline-variant group-hover:border-primary transition-colors duration-300">
+                                                        <img alt="NZ Custom Solid Timber Bedroom Furniture"
+                                                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4FwC49AWuL8QjCu07AttAhOdh0zw5S33evsT8Z0rqjR7Ikjsmvbjkivhqcnr5DTbXbGm5ukfiAk_f1_45gJyP1d0LqYZxOsfyVy5VEXBSDlJZfwTJel7N4QvsxeXSvT8ilE6nzkEhg1B_VdurwmWwQrjf4zbMKbnJ-eloX183Poui3DZyLgHx5ZbkXVdhojIYfL9kNXp9Y55rpsoEXlXCvMGSeKRT2zkwoVn6ASsAU7ptIYHqkI0AyrstN3farGss-40">
+                                                </div>
+                                                <h3
+                                                        class="font-headline-md text-lg text-primary group-hover:text-secondary transition-colors">
+                                                        NZ Custom Solid Timber Bedroom Furniture</h3>
+                                        </a>
+                                </div>
+                        </div>
+                </section>
+                <section class="bg-surface-container-low border-y border-outline-variant py-16">
+                        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                                <div class="text-center mb-16">
+                                        <h2
+                                                class="font-display-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4 uppercase tracking-[0.2em]">
+                                                Shop by What Matters to You</h2>
+                                        <p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">Find the right
+                                                comfort for the way you sleep.</p>
+                                </div>
+                                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                                        <a class="group flex flex-col items-center justify-center text-center p-8 bg-white border border-outline-variant rounded-sm hover:border-primary hover:shadow-lg transition-all duration-500 ease-in-out h-48 hover:scale-105 duration-300"
+                                                href="#">
+                                                <div
+                                                        class="w-12 h-12 flex items-center justify-center mb-4 rounded-full bg-surface-container transition-colors duration-300 group-hover:bg-surface-container-highest">
+                                                        <span class="material-symbols-outlined text-primary group-hover:text-on-primary transition-colors"
+                                                                style="color: rgb(86, 82, 41);">airline_seat_individual_suite</span>
+                                                </div>
+                                                <span
+                                                        class="font-button text-button text-primary uppercase tracking-widest mb-1">Side</span>
+                                                <span
+                                                        class="font-body-md text-xs text-on-surface-variant">Sleeper</span>
+                                        </a>
+                                        <a class="group flex flex-col items-center justify-center text-center p-8 bg-white border border-outline-variant rounded-sm hover:border-primary hover:shadow-lg transition-all duration-500 ease-in-out h-48 hover:scale-105 duration-300"
+                                                href="#">
+                                                <div
+                                                        class="w-12 h-12 flex items-center justify-center mb-4 rounded-full bg-surface-container transition-colors duration-300 group-hover:bg-surface-container-highest">
+                                                        <span class="material-symbols-outlined text-primary group-hover:text-on-primary transition-colors"
+                                                                style="color: rgb(179, 75, 30);">accessibility_new</span>
+                                                </div>
+                                                <span
+                                                        class="font-button text-button text-primary uppercase tracking-widest mb-1">Back</span>
+                                                <span
+                                                        class="font-body-md text-xs text-on-surface-variant">Sleeper</span>
+                                        </a>
+                                        <a class="group flex flex-col items-center justify-center text-center p-8 bg-white border border-outline-variant rounded-sm hover:border-primary hover:shadow-lg transition-all duration-500 ease-in-out h-48 hover:scale-105 duration-300"
+                                                href="#">
+                                                <div
+                                                        class="w-12 h-12 flex items-center justify-center mb-4 rounded-full bg-surface-container transition-colors duration-300 group-hover:bg-surface-container-highest">
+                                                        <span class="material-symbols-outlined text-primary group-hover:text-on-primary transition-colors"
+                                                                style="color: rgb(86, 82, 41);">airline_seat_flat</span>
+                                                </div>
+                                                <span
+                                                        class="font-button text-button text-primary uppercase tracking-widest mb-1">Stomach</span>
+                                                <span
+                                                        class="font-body-md text-xs text-on-surface-variant">Sleeper</span>
+                                        </a>
+                                        <a class="group flex flex-col items-center justify-center text-center p-8 bg-white border border-outline-variant rounded-sm hover:border-primary hover:shadow-lg transition-all duration-500 ease-in-out h-48 hover:scale-105 duration-300"
+                                                href="#">
+                                                <div
+                                                        class="w-12 h-12 flex items-center justify-center mb-4 rounded-full bg-surface-container transition-colors duration-300 group-hover:bg-surface-container-highest">
+                                                        <span class="material-symbols-outlined text-primary group-hover:text-on-primary transition-colors"
+                                                                style="color: rgb(179, 75, 30);">group</span>
+                                                </div>
+                                                <span
+                                                        class="font-button text-button text-primary uppercase tracking-widest mb-1">Couples</span>
+                                                <span
+                                                        class="font-body-md text-xs text-on-surface-variant">Co-Sleeping</span>
+                                        </a>
+                                        <a class="group flex flex-col items-center justify-center text-center p-8 bg-white border border-outline-variant rounded-sm hover:border-primary hover:shadow-lg transition-all duration-500 ease-in-out h-48 hover:scale-105 duration-300"
+                                                href="#">
+                                                <div
+                                                        class="w-12 h-12 flex items-center justify-center mb-4 rounded-full bg-surface-container transition-colors duration-300 group-hover:bg-surface-container-highest">
+                                                        <span class="material-symbols-outlined text-primary group-hover:text-on-primary transition-colors"
+                                                                style="color: rgb(86, 82, 41);">thermostat</span>
+                                                </div>
+                                                <span
+                                                        class="font-button text-button text-primary uppercase tracking-widest mb-1">Hot</span>
+                                                <span
+                                                        class="font-body-md text-xs text-on-surface-variant">Sleeper</span>
+                                        </a>
+                                        <a class="group flex flex-col items-center justify-center text-center p-8 bg-white border border-outline-variant rounded-sm hover:border-primary hover:shadow-lg transition-all duration-500 ease-in-out h-48 hover:scale-105 duration-300"
+                                                href="#">
+                                                <div
+                                                        class="w-12 h-12 flex items-center justify-center mb-4 rounded-full bg-surface-container transition-colors duration-300 group-hover:bg-surface-container-highest">
+                                                        <span class="material-symbols-outlined text-primary group-hover:text-on-primary transition-colors"
+                                                                style="color: rgb(179, 75, 30);">child_care</span>
+                                                </div>
+                                                <span
+                                                        class="font-button text-button text-primary uppercase tracking-widest mb-1">Kids
+                                                        &amp; Teens</span>
+                                                <span class="font-body-md text-xs text-on-surface-variant">Growing
+                                                        Bodies</span>
+                                        </a>
+                                </div>
+                        </div>
+                </section>
+                <section class="border-y border-outline-variant bg-surface-container-low pt-16 pb-section-gap">
+                        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                                <div class="flex justify-between items-end mb-12">
+                                        <h2
+                                                class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+                                                Our Customer Favourites</h2><a
+                                                class="hidden md:inline-block font-label-caps text-label-caps text-primary hover:text-secondary transition-colors uppercase border-b border-primary pb-1"
+                                                href="#">Shop Best Sellers</a>
+                                </div>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+                                        <div
+                                                class="group flex flex-col h-full bg-white border border-outline-variant hover:border-primary-container transition-all duration-300 rounded-sm overflow-hidden">
+                                                <div
+                                                        class="relative aspect-[1.54] overflow-hidden bg-surface-container-low">
+                                                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                                data-alt="The INNATURE ‘COMFI’ Organic Latex Mattress shown in a clean, minimalist setting, highlighting its medium-soft supportive layers."
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcOzRYY0wDFTxnaJS0LXXK0wogNmjl-lyhorlptafuxf58GlN0Tkvz8XDzthSGAYo1ArFLHy9XcMoCxDCnNH1CxeY4rkmduh925TrEZaZ5aaJAbz3m_34hd7zVUorgWq4tmlXsJzGlXUc8UXZi4BJakiCTCsqAkgKW0OnusT7v4P0_6Q6Vom0zCpzIJjRHczKP2Kd_Pql7SXbEg7R7zJhR2J3kUnIKPWy0NokehD-7ISaNB2fd1EPUzA">
+                                                        <div
+                                                                class="absolute top-2 left-2 bg-secondary/10 px-2 py-1 rounded-sm text-secondary font-label-caps text-[10px]">
+                                                                100% Natural</div>
+                                                </div>
+                                                <div class="p-4 flex flex-col flex-grow">
+                                                        <h3
+                                                                class="font-headline-md text-headline-md text-primary mb-2 text-lg">
+                                                                INNATURE ‘COMFI’ Organic Latex Mattress - Medium Soft
+                                                        </h3>
+                                                        <p class="font-body-md text-on-surface-variant mt-auto">From
+                                                                $1,895.00 NZD</p>
+                                                </div>
+                                        </div>
+                                        <div
+                                                class="group flex flex-col h-full bg-white border border-outline-variant hover:border-primary-container transition-all duration-300 rounded-sm overflow-hidden">
+                                                <div
+                                                        class="relative aspect-[1.54] overflow-hidden bg-surface-container-low">
+                                                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                                data-alt="The 'Gypsy' Slat Bed Base featured in a bright room, showcasing its floating bed feel and sturdy natural timber construction."
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6FRClrYQNffPRAUz3arggsUyidALH_m4zyXWd4ZVWEOflwd09eBKaBhHOL6smC4eFCwTgRMXrDHy6auJ4oHwrvmvgkaqKcW4ViVHtKJg1xWljDOv4YCpO22UrqmadLmpSHGYZIRcbdlTSlzAbZMpr2gAVMNvrW8Hh19hi7hoBE7SnSejEwsa3FHucCDXTr-1FyrGPWqW__vRFQz4UX0POPyhilfxBvkm2-i5CAfZZ_6f-J-75JJs55g">
+                                                </div>
+                                                <div class="p-4 flex flex-col flex-grow">
+                                                        <h3
+                                                                class="font-headline-md text-headline-md text-primary mb-2 text-lg">
+                                                                'CLOUD' Organic Latex Mattress</h3>
+                                                        <p class="font-body-md text-on-surface-variant mt-auto">From
+                                                                $1,895.00 NZD</p>
+                                                </div>
+                                        </div>
+                                        <div
+                                                class="group flex flex-col h-full bg-white border border-outline-variant hover:border-primary-container transition-all duration-300 rounded-sm overflow-hidden">
+                                                <div
+                                                        class="relative aspect-[1.54] overflow-hidden bg-surface-container-low">
+                                                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                                data-alt="A fluffy INNATURE Wisewool Pillow resting on organic sheets, beautifully lit to show the texture of the natural wool fill."
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMMGDlGHY76BxhCaHXfEvNvPOHfS0sUAka_VrgvBoSTa-n2cUWnryL6ytM5FiW1VdleQOl_iwrMmZIUoZOmUNFNY1VrwiN0TvJtLoFbWOGkvvO8-D0TWKgqBpA1BIjbK6NOI9WsretBu6Etw5z6Be6LpAOhlGntj9s3LSWsQKQoUCGp5-D6EJdiNlDRoGAt0lvaJ6_nD5iA8iP9bGpUdrYruyhljhn-Q3981_RpncJ-t6vp6WOPiVw1-O6xnPyOL9WKRY">
+                                                </div>
+                                                <div class="p-4 flex flex-col flex-grow">
+                                                        <h3
+                                                                class="font-headline-md text-headline-md text-primary mb-2 text-lg">
+                                                                INNATURE pure Wisewool Pillows</h3>
+                                                        <p class="font-body-md text-on-surface-variant mt-auto">From
+                                                                $125.00 NZD</p>
+                                                </div>
+                                        </div>
+                                        <div
+                                                class="group flex flex-col h-full bg-white border border-outline-variant hover:border-primary-container transition-all duration-300 rounded-sm overflow-hidden">
+                                                <div
+                                                        class="relative aspect-[1.54] overflow-hidden bg-surface-container-low">
+                                                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                                data-alt="An INNATURE Traditional ‘Roll Up’ Futon Mattress neatly rolled and secured, placed on a wooden floor in a serene setting."
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnTIbMxjNryty7B8ptBQAoxm9i_vjEESR9FOHXgxoXrkwpFT8aiZ5YHaAqcgZ_e8SGw4qMEJ9AA8kUirV0l1ZFmO-XysmfqgB_-VOdbL3j_NsfIbPUj1Jdd0QY6JqzT5sLUo9LQLspyB6ZV0w434w_bLq22R5M3-6A3ftPxsl4lQMAwlKouo94WKhwbmL2OdU8QqJsChsL5pqQptLDRbwWsMnst2WOz05rAvc_3A3NYPsDv2ANmBqSA43KyuZ6xN96D9g">
+                                                </div>
+                                                <div class="p-4 flex flex-col flex-grow">
+                                                        <h3
+                                                                class="font-headline-md text-headline-md text-primary mb-2 text-lg">
+                                                                INNATURE Traditional ‘Roll Up’ Futon Mattress</h3>
+                                                        <p class="font-body-md text-on-surface-variant mt-auto">From
+                                                                $595.00 NZD</p>
+                                                </div>
+                                        </div>
+                                </div>
+                                <div class="mt-8 text-center md:hidden"><a
+                                                class="inline-block font-label-caps text-label-caps text-primary border-b border-primary pb-1"
+                                                href="#">Shop Best Sellers</a></div>
+                        </div>
+                </section>
+                <!-- Crafted for Comfort Section -->
+                <section class="bg-deep-forest text-on-primary py-section-gap relative overflow-hidden">
+                        <div class="texture-overlay" style="opacity: 0.05;"></div>
+                        <div
+                                class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-16 items-center relative z-20">
+                                <div>
+                                        <h2
+                                                class="font-display-lg text-headline-lg-mobile md:text-display-lg mb-8 text-bone-white">
+                                                Crafted for Comfort. Backed by Science.</h2>
+                                        <p class="font-body-lg text-inverse-on-surface mb-12 max-w-xl">We believe that a
+                                                truly restful sleep starts with pure, honest materials. No chemicals. No
+                                                synthetics. Just nature's finest ingredients, handcrafted in New Zealand
+                                                for your wellbeing.</p>
+                                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+                                                <div
+                                                        class="flex items-start gap-4 p-4 rounded-sm bg-white/5 border border-moss-light/20">
+                                                        <span class="material-symbols-outlined text-moss-light"
+                                                                style="font-variation-settings: &quot;FILL&quot; 1;">eco</span>
+                                                        <div>
+                                                                <h4
+                                                                        class="font-headline-md text-lg text-bone-white mb-1">
+                                                                        GOTS Certified Organic Cotton</h4>
+                                                                <p class="text-inverse-on-surface text-sm">Global
+                                                                        Organic Textile Standard - grown without harmful
+                                                                        pesticides.</p>
+                                                        </div>
+                                                </div>
+                                                <div
+                                                        class="flex items-start gap-4 p-4 rounded-sm bg-white/5 border border-moss-light/20">
+                                                        <span class="material-symbols-outlined text-moss-light"
+                                                                style="font-variation-settings: &quot;FILL&quot; 1;">verified</span>
+                                                        <div>
+                                                                <h4
+                                                                        class="font-headline-md text-lg text-bone-white mb-1">
+                                                                        NZ Made</h4>
+                                                                <p class="text-inverse-on-surface text-sm">Handcrafted
+                                                                        in Auckland, New Zealand by our skilled
+                                                                        artisans.</p>
+                                                        </div>
+                                                </div>
+                                                <div
+                                                        class="flex items-start gap-4 p-4 rounded-sm bg-white/5 border border-moss-light/20">
+                                                        <span class="material-symbols-outlined text-moss-light"
+                                                                style="font-variation-settings: &quot;FILL&quot; 1;">temp_preferences_custom</span>
+                                                        <div>
+                                                                <h4
+                                                                        class="font-headline-md text-lg text-bone-white mb-1">
+                                                                        pure Wisewool</h4>
+                                                                <p class="text-inverse-on-surface text-sm">Natural NZ
+                                                                        Wool providing superior temperature regulation.
+                                                                </p>
+                                                        </div>
+                                                </div>
+                                                <div
+                                                        class="flex items-start gap-4 p-4 rounded-sm bg-white/5 border border-moss-light/20">
+                                                        <span class="material-symbols-outlined text-moss-light"
+                                                                style="font-variation-settings: &quot;FILL&quot; 1;">water_drop</span>
+                                                        <div>
+                                                                <h4
+                                                                        class="font-headline-md text-lg text-bone-white mb-1">
+                                                                        TENCEL™</h4>
+                                                                <p class="text-inverse-on-surface text-sm">Sustainably
+                                                                        sourced wood fibers for silky smooth moisture
+                                                                        management.</p>
+                                                        </div>
+                                                </div>
+                                                <div
+                                                        class="flex items-start gap-4 p-4 rounded-sm bg-white/5 border border-moss-light/20">
+                                                        <span class="material-symbols-outlined text-moss-light"
+                                                                style="font-variation-settings: &quot;FILL&quot; 1;">potted_plant</span>
+                                                        <div>
+                                                                <h4
+                                                                        class="font-headline-md text-lg text-bone-white mb-1">
+                                                                        100% Natural Latex</h4>
+                                                                <p class="text-inverse-on-surface text-sm">Certified
+                                                                        pure and chemical-free for a healthy sleep
+                                                                        environment.</p>
+                                                        </div>
+                                                </div>
+                                                <div
+                                                        class="flex items-start gap-4 p-4 rounded-sm bg-white/5 border border-moss-light/20">
+                                                        <span class="material-symbols-outlined text-moss-light"
+                                                                style="font-variation-settings: &quot;FILL&quot; 1;">forest</span>
+                                                        <div>
+                                                                <h4
+                                                                        class="font-headline-md text-lg text-bone-white mb-1">
+                                                                        FSC Certified Timber</h4>
+                                                                <p class="text-inverse-on-surface text-sm">Responsibly
+                                                                        sourced wood for our bed frames and furniture.
+                                                                </p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                </div>
+                                <div class="relative h-[600px] w-full rounded-sm overflow-hidden">
+                                        <img class="absolute inset-0 w-full h-full object-cover"
+                                                data-alt="A peaceful image of a couple sleeping deeply on a comfortable, high-quality organic mattress, softly lit to emphasize restfulness and the natural textures of their bedding."
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuACItoJ0BzzZcC9EqeG6V_hN7jMtrGjc_pGfj4fyaFPbx33MSDnSxBOJwbn5iQABArqB4sNwVe5TFTM7ugaR-xpxB80eYJWuPIK3OSTO9An8fvvGcrHsVk764XDbAWaa1giAJeYu9Wd8W6XOdBUZGmDqHbMKA6AUTEyeBTrc4jnPL_BRnjxEyh8qreFn11PwXzDavYeS6nu17TLlLgdfEGd81WoHwsPUrS9xSzFYGahtQMaJjq8OLcNgg">
+                                </div>
+                        </div>
+                </section>
+                <!-- CTA Banner -->
+                <section class="py-24 bg-surface">
+                        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                                <div class="text-center mb-16">
+                                        <h2 class="font-display-lg text-headline-lg-mobile md:text-headline-lg mb-4"
+                                                style="color: rgb(48, 54, 21);">What Makes Innature Different?</h2>
+                                        <p class="font-body-lg text-on-surface-variant">Thoughtfully made. Naturally
+                                                better.</p>
+                                </div>
+                                <div class="grid grid-cols-1 md:grid-cols-5 gap-12">
+                                        <div class="flex flex-col items-center text-center">
+                                                <span class="material-symbols-outlined text-4xl mb-6"
+                                                        style="color: rgb(90, 96, 48);">eco</span>
+                                                <h3 class="font-headline-md text-lg mb-3"
+                                                        style="color: rgb(48, 54, 21);">Certified Organic</h3>
+                                                <p class="font-body-md text-on-surface-variant">100% certified organic
+                                                        latex and carefully selected natural materials.</p>
+                                        </div>
+                                        <div class="flex flex-col items-center text-center">
+                                                <span class="material-symbols-outlined text-4xl mb-6"
+                                                        style="color: rgb(90, 96, 48);">home_pin</span>
+                                                <h3 class="font-headline-md text-lg mb-3"
+                                                        style="color: rgb(48, 54, 21);">Handcrafted in Auckland</h3>
+                                                <p class="font-body-md text-on-surface-variant">Made locally with care
+                                                        and attention to detail.</p>
+                                        </div>
+                                        <div class="flex flex-col items-center text-center">
+                                                <span class="material-symbols-outlined text-4xl mb-6"
+                                                        style="color: rgb(90, 96, 48);">tune</span>
+                                                <h3 class="font-headline-md text-lg mb-3"
+                                                        style="color: rgb(48, 54, 21);">Custom Comfort</h3>
+                                                <p class="font-body-md text-on-surface-variant">Choose comfort that
+                                                        suits your needs.</p>
+                                        </div>
+                                        <div class="flex flex-col items-center text-center">
+                                                <span class="material-symbols-outlined text-4xl mb-6"
+                                                        style="color: rgb(90, 96, 48);">verified</span>
+                                                <h3 class="font-headline-md text-lg mb-3"
+                                                        style="color: rgb(48, 54, 21);">Designed to Last</h3>
+                                                <p class="font-body-md text-on-surface-variant">Durable natural
+                                                        materials and thoughtful construction.</p>
+                                        </div>
+                                        <div class="flex flex-col items-center text-center">
+                                                <span class="material-symbols-outlined text-4xl mb-6"
+                                                        style="color: rgb(90, 96, 48);">clean_hands</span>
+                                                <h3 class="font-headline-md text-lg mb-3"
+                                                        style="color: rgb(48, 54, 21);">Natural &amp; Non-Toxic</h3>
+                                                <p class="font-body-md text-on-surface-variant">A cleaner sleep
+                                                        environment without unnecessary harmful chemicals.</p>
+                                        </div>
+                                </div>
+                        </div>
+                </section>
+                <section class="py-24 bg-surface-container border-y border-outline-variant">
+                        <div class="max-w-3xl mx-auto px-margin-mobile text-center">
+                                <h2
+                                        class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6">
+                                        Need Help Choosing the Right Mattress?</h2>
+                                <p class="font-body-lg text-on-surface-variant mb-10">Book a Sleep Consultation with our
+                                        expert team – we’re here to help you find the perfect fit for your body and
+                                        sleep style.</p>
+                                <a class="inline-block bg-deep-forest text-bone-white font-button text-button py-4 px-10 rounded-sm hover:bg-primary transition-colors duration-300 shadow-md"
+                                        href="/pages/sleep-consultation">Book a Sleep Consultation</a>
+                        </div>
+                </section>
+        </main>
+        <!-- Footer (Derived from JSON) -->
+        <section class="py-16 border-y border-outline-variant bg-surface-dim">
+                <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                        <div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-12">
+                                <div class="flex flex-col gap-2">
+                                        <h2 class="font-headline-md text-headline-md md:text-headline-lg text-primary">
+                                                What Our Customers Are Saying</h2>
+                                        <div class="flex items-center gap-3">
+                                                <div class="flex text-secondary">
+                                                        <span class="material-symbols-outlined">star</span>
+                                                        <span class="material-symbols-outlined">star</span>
+                                                        <span class="material-symbols-outlined">star</span>
+                                                        <span class="material-symbols-outlined">star</span>
+                                                        <span class="material-symbols-outlined">star</span>
+                                                </div>
+                                                <span class="font-body-md text-on-surface-variant">4.9/5 based on 124
+                                                        reviews</span>
+                                        </div>
+                                </div>
+                                <button
+                                        class="bg-deep-forest text-bone-white font-button text-button py-3 px-8 rounded hover:bg-primary transition-colors uppercase tracking-widest">Write
+                                        a Review</button>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                                <div
+                                        class="bg-white p-8 border border-outline-variant rounded-lg flex flex-col gap-4 shadow-sm">
+                                        <div class="flex justify-between items-start">
+                                                <div class="flex text-secondary">
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                </div>
+                                                <span class="text-xs font-label-caps text-on-surface-variant uppercase">Oct
+                                                        12, 2024</span>
+                                        </div>
+                                        <h3 class="font-headline-md text-xl text-primary">Best sleep for a very long
+                                                time</h3>
+                                        <p class="font-body-md text-on-surface-variant leading-relaxed">"Oh wow, beyond
+                                                happy and impressed with new queen mattress &amp; topper. Since the past
+                                                3 nights, I have not had numb feelings in fingers and have had the best
+                                                sleep for a very long time."</p>
+                                        <div class="mt-auto pt-4 flex items-center gap-2">
+                                                <span class="font-bold text-on-surface">Annette Ashley</span>
+                                                <div class="flex items-center gap-1 text-secondary">
+                                                        <span class="material-symbols-outlined text-xs">verified</span>
+                                                        <span class="text-[10px] font-label-caps uppercase">Verified
+                                                                Buyer</span>
+                                                </div>
+                                        </div>
+                                </div>
+                                <div
+                                        class="bg-white p-8 border border-outline-variant rounded-lg flex flex-col gap-4 shadow-sm">
+                                        <div class="flex justify-between items-start">
+                                                <div class="flex text-secondary">
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                </div>
+                                                <span class="text-xs font-label-caps text-on-surface-variant uppercase">Nov
+                                                        05, 2024</span>
+                                        </div>
+                                        <h3 class="font-headline-md text-xl text-primary">Incredible quality</h3>
+                                        <p class="font-body-md text-on-surface-variant leading-relaxed">"We value the
+                                                craftsmanship, quality and beautiful products they use to make their
+                                                beds which can be customised. I find the staff extremely helpful and
+                                                knowledgeable."</p>
+                                        <div class="mt-auto pt-4 flex items-center gap-2">
+                                                <span class="font-bold text-on-surface">Geetha Verhaeghe</span>
+                                                <div class="flex items-center gap-1 text-secondary">
+                                                        <span class="material-symbols-outlined text-xs">verified</span>
+                                                        <span class="text-[10px] font-label-caps uppercase">Verified
+                                                                Buyer</span>
+                                                </div>
+                                        </div>
+                                </div>
+                                <div
+                                        class="bg-white p-8 border border-outline-variant rounded-lg flex flex-col gap-4 shadow-sm">
+                                        <div class="flex justify-between items-start">
+                                                <div class="flex text-secondary">
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                        <span class="material-symbols-outlined text-sm">star</span>
+                                                </div>
+                                                <span class="text-xs font-label-caps text-on-surface-variant uppercase">Jan
+                                                        18, 2025</span>
+                                        </div>
+                                        <h3 class="font-headline-md text-xl text-primary">Comfortable and made to last
+                                        </h3>
+                                        <p class="font-body-md text-on-surface-variant leading-relaxed">"The beds are
+                                                comfortable, beautiful, and made to last. We love that they are made
+                                                from natural materials. Special mention for their pillows, they're all
+                                                so comfy!"</p>
+                                        <div class="mt-auto pt-4 flex items-center gap-2">
+                                                <span class="font-bold text-on-surface">B Z</span>
+                                                <div class="flex items-center gap-1 text-secondary">
+                                                        <span class="material-symbols-outlined text-xs">verified</span>
+                                                        <span class="text-[10px] font-label-caps uppercase">Verified
+                                                                Buyer</span>
+                                                </div>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </section>
+        <section class="py-section-gap bg-surface">
+                <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                        <div class="flex flex-col md:flex-row justify-between items-center gap-6 mb-12">
+                                <div class="flex flex-col gap-2 text-center md:text-left">
+                                        <h2
+                                                class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+                                                INNATURE Moments on Instagram</h2>
+                                        <p class="font-body-md text-on-surface-variant">Follow our journey of natural
+                                                sleep and craftsmanship.</p>
+                                </div>
+                                <a class="bg-deep-forest text-bone-white font-button text-button py-3 px-8 rounded hover:bg-primary transition-colors uppercase tracking-widest flex items-center gap-2"
+                                        href="#">
+                                        <span class="material-symbols-outlined text-sm">photo_camera</span>
+                                        Follow @innature_nz
+                                </a>
+                        </div>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter"><!-- Instagram Post 1 -->
+                                <div
+                                        class="aspect-square overflow-hidden rounded-sm bg-surface-container border border-outline-variant hover:border-primary transition-colors duration-300">
+                                        <img alt="Minimalist organic bedroom with natural bedding"
+                                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 ease-in-out"
+                                                src="https://lh3.googleusercontent.com/aida/AP1WRLuV8Jsrxbv1XkqxCb2KOwvMfyffZQSdYEe-kPe0dJsN6gGhnaDy0z4vihSvO0CmTwWLLO_HOKFUUgPdqzSrHWdJg9yiWFXDTxJ-RBYpEejKGzpjBF0dwPl1I2mYN6Ep0Sw40efXLM8_G3QstgZDaz8DKqmY1ttMz5frFwAdsF31dwbe8QhX4_16LvAX-FKzSfTYGxaM7UuXUDfHEy9wqDYVxhNvKnaeSiDPhMNe270nE6VV3ePmKjgLKCTx">
+                                </div>
+                                <!-- Instagram Post 2 -->
+                                <div
+                                        class="aspect-square overflow-hidden rounded-sm bg-surface-container border border-outline-variant hover:border-primary transition-colors duration-300">
+                                        <img alt="Premium organic cotton sheets in bone-white"
+                                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 ease-in-out"
+                                                src="https://lh3.googleusercontent.com/aida/AP1WRLuQDAyhp7vts58okjYG_vRJ23KZj8JZfAwDDisIRm0YmkuKyjgno2SszVk1eMborPGaFsR-DPgraoYgfB-5ParFjiLT9FvoojdiIMXJpIGJ9s1ADyienSz2lY_c_Qu7sKg0ourkMwFFO-HAsQVsTNI-FRU8I4ZsQJE0d4GtoMPzXw1Q1eDKsft-7_4y-XAEypNBBJ6hCqwbF8N0AYXHVC9MGlzErvnOchh3_fEIAWSCm3eAHbTSBFv53eA">
+                                </div>
+                                <!-- Instagram Post 3 -->
+                                <div
+                                        class="aspect-square overflow-hidden rounded-sm bg-surface-container border border-outline-variant hover:border-primary transition-colors duration-300">
+                                        <img alt="Soft morning light on organic bedding"
+                                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 ease-in-out"
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaWtRxIQ7en9EG2wvrs9oGrGDI6FDrm-tmssvQ5g7UcxnRhIEUPEt68E6KG8L6k-Zs6J_3u3ZubwjGpOBWsUE89F8cuzLZjf1CnZP1fJz-KpXjdqLJap8NnqUjqB6JSZctUAypvOrLxmeSo-sZyHu0pJncb3kallWDKCEKFnya7RuFe2yGAjbV_dv4Q9vGDa39u3mI-3guB-GQQUWsfh9Bs6ZDJ0xrUH5ZHBsPxY8pvoBsOz9iCqnrYBw5ZXzo_ysUWrM">
+                                </div>
+                                <!-- Instagram Post 4 -->
+                                <div
+                                        class="aspect-square overflow-hidden rounded-sm bg-surface-container border border-outline-variant hover:border-primary transition-colors duration-300">
+                                        <img alt="Stack of fluffy organic pillows"
+                                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 ease-in-out"
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdOrUAsnvpqGiXXVy6vs-2B8m5ckg2IZG7pHK974rxKZKvFQHnH0Z7hNNjQ2lVxEDVsQme5nDAvBX7fkFGo9DKs1I5nNmslQ9DIJORhekmNQyqr0jKftP7emqqk5sq4MegaC63-RPiq0lWde-hlBG_xzniQbUG7chL1gXD1Rc2YtwE9fEWkPXMUtx4vezPWSJpb-valFewMYn49-mhhHbSi5jQE67W35cbq1xRBtUzauMFy-TRhOHsg7h_BT8cepATjFE">
+                                </div>
+                        </div>
+                </div>
+        </section>
+        <section class="py-section-gap bg-surface-container-low border-t border-outline-variant">
+                <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                        <!-- Header -->
+                        <div class="text-center mb-16 max-w-3xl mx-auto">
+                                <span
+                                        class="block font-label-caps text-label-caps uppercase tracking-[0.4em] text-secondary mb-4">LEARN,
+                                        COMPARE &amp; CHOOSE BETTER</span>
+                                <h2 class="font-display-lg text-headline-md md:text-headline-lg text-primary mb-6">
+                                        Helpful guides and comparisons to make a confident choice.</h2>
+                                <p class="font-body-lg text-on-surface-variant">Explore our expert guides and
+                                        side-by-side comparisons to understand your options and choose what’s right for
+                                        you.</p>
+                        </div>
+
+                        <!-- Grid -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-16">
+                                <!-- Card 1: Latex vs Memory Foam -->
+                                <div
+                                        class="bg-white border border-outline-variant rounded-lg overflow-hidden flex flex-col group hover:shadow-lg transition-all duration-300">
+                                        <div class="relative aspect-[1.2] overflow-hidden">
+                                                <img src="https://lh3.googleusercontent.com/aida/AP1WRLuV8Jsrxbv1XkqxCb2KOwvMfyffZQSdYEe-kPe0dJsN6gGhnaDy0z4vihSvO0CmTwWLLO_HOKFUUgPdqzSrHWdJg9yiWFXDTxJ-RBYpEejKGzpjBF0dwPl1I2mYN6Ep0Sw40efXLM8_G3QstgZDaz8DKqmY1ttMz5frFwAdsF31dwbe8QhX4_16LvAX-FKzSfTYGxaM7UuXUDfHEy9wqDYVxhNvKnaeSiDPhMNe270nE6VV3ePmKjgLKCTx"
+                                                        alt="Latex vs Memory Foam"
+                                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                                                <div
+                                                        class="absolute top-4 left-4 bg-white/90 px-3 py-1 rounded-sm flex items-center gap-2 shadow-sm">
+                                                        <span
+                                                                class="material-symbols-outlined text-sm text-primary">balance</span>
+                                                        <span
+                                                                class="font-label-caps text-[10px] uppercase tracking-widest text-primary">Compare</span>
+                                                </div>
+                                        </div>
+                                        <div class="p-8 flex flex-col items-start text-left">
+                                                <div
+                                                        class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-6">
+                                                        <span
+                                                                class="material-symbols-outlined text-primary">layers</span>
+                                                </div>
+                                                <h3 class="font-headline-md text-2xl text-primary mb-4">Latex vs Memory
+                                                        Foam</h3>
+                                                <p class="font-body-md text-on-surface-variant mb-8">Understand the key
+                                                        differences in comfort, support, materials and durability.</p>
+                                                <a href="#"
+                                                        class="font-button text-button uppercase tracking-widest text-tertiary hover:text-primary transition-colors mt-auto">READ
+                                                        GUIDE →</a>
+                                        </div>
+                                </div>
+
+                                <!-- Card 2: Natural vs Synthetic -->
+                                <div
+                                        class="bg-white border border-outline-variant rounded-lg overflow-hidden flex flex-col group hover:shadow-lg transition-all duration-300">
+                                        <div class="relative aspect-[1.2] overflow-hidden">
+                                                <img src="https://lh3.googleusercontent.com/aida/AP1WRLuQDAyhp7vts58okjYG_vRJ23KZj8JZfAwDDisIRm0YmkuKyjgno2SszVk1eMborPGaFsR-DPgraoYgfB-5ParFjiLT9FvoojdiIMXJpIGJ9s1ADyienSz2lY_c_Qu7sKg0ourkMwFFO-HAsQVsTNI-FRU8I4ZsQJE0d4GtoMPzXw1Q1eDKsft-7_4y-XAEypNBBJ6hCqwbF8N0AYXHVC9MGlzErvnOchh3_fEIAWSCm3eAHbTSBFv53eA"
+                                                        alt="Natural Latex vs Synthetic Latex"
+                                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                                                <div
+                                                        class="absolute top-4 left-4 bg-white/90 px-3 py-1 rounded-sm flex items-center gap-2 shadow-sm">
+                                                        <span
+                                                                class="material-symbols-outlined text-sm text-primary">balance</span>
+                                                        <span
+                                                                class="font-label-caps text-[10px] uppercase tracking-widest text-primary">Compare</span>
+                                                </div>
+                                        </div>
+                                        <div class="p-8 flex flex-col items-start text-left">
+                                                <div
+                                                        class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-6">
+                                                        <span
+                                                                class="material-symbols-outlined text-primary">potted_plant</span>
+                                                </div>
+                                                <h3 class="font-headline-md text-2xl text-primary mb-4">Natural Latex vs
+                                                        Synthetic Latex</h3>
+                                                <p class="font-body-md text-on-surface-variant mb-8">What's the
+                                                        difference, and why does it matter for your sleep and health?
+                                                </p>
+                                                <a href="#"
+                                                        class="font-button text-button uppercase tracking-widest text-tertiary hover:text-primary transition-colors mt-auto">READ
+                                                        GUIDE →</a>
+                                        </div>
+                                </div>
+
+                                <!-- Card 3: How to Choose -->
+                                <div
+                                        class="bg-white border border-outline-variant rounded-lg overflow-hidden flex flex-col group hover:shadow-lg transition-all duration-300">
+                                        <div class="relative aspect-[1.2] overflow-hidden">
+                                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaWtRxIQ7en9EG2wvrs9oGrGDI6FDrm-tmssvQ5g7UcxnRhIEUPEt68E6KG8L6k-Zs6J_3u3ZubwjGpOBWsUE89F8cuzLZjf1CnZP1fJz-KpXjdqLJap8NnqUjqB6JSZctUAypvOrLxmeSo-sZyHu0pJncb3kallWDKCEKFnya7RuFe2yGAjbV_dv4Q9vGDa39u3mI-3guB-GQQUWsfh9Bs6ZDJ0xrUH5ZHBsPxY8pvoBsOz9iCqnrYBw5ZXzo_ysUWrM"
+                                                        alt="How to Choose the Right Mattress"
+                                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                                                <div
+                                                        class="absolute top-4 left-4 bg-white/90 px-3 py-1 rounded-sm flex items-center gap-2 shadow-sm">
+                                                        <span
+                                                                class="material-symbols-outlined text-sm text-primary">menu_book</span>
+                                                        <span
+                                                                class="font-label-caps text-[10px] uppercase tracking-widest text-primary">Guide</span>
+                                                </div>
+                                        </div>
+                                        <div class="p-8 flex flex-col items-start text-left">
+                                                <div
+                                                        class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-6">
+                                                        <span
+                                                                class="material-symbols-outlined text-primary">assignment</span>
+                                                </div>
+                                                <h3 class="font-headline-md text-2xl text-primary mb-4">How to Choose
+                                                        the Right Mattress</h3>
+                                                <p class="font-body-md text-on-surface-variant mb-8">A simple
+                                                        step-by-step guide to help you find the perfect mattress for
+                                                        your needs.</p>
+                                                <a href="#"
+                                                        class="font-button text-button uppercase tracking-widest text-tertiary hover:text-primary transition-colors mt-auto">READ
+                                                        GUIDE →</a>
+                                        </div>
+                                </div>
+
+                                <!-- Card 4: Why Natural Materials -->
+                                <div
+                                        class="bg-white border border-outline-variant rounded-lg overflow-hidden flex flex-col group hover:shadow-lg transition-all duration-300">
+                                        <div class="relative aspect-[1.2] overflow-hidden">
+                                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdOrUAsnvpqGiXXVy6vs-2B8m5ckg2IZG7pHK974rxKZKvFQHnH0Z7hNNjQ2lVxEDVsQme5nDAvBX7fkFGo9DKs1I5nNmslQ9DIJORhekmNQyqr0jKftP7emqqk5sq4MegaC63-RPiq0lWde-hlBG_xzniQbUG7chL1gXD1Rc2YtwE9fEWkPXMUtx4vezPWSJpb-valFewMYn49-mhhHbSi5jQE67W35cbq1xRBtUzauMFy-TRhOHsg7h_BT8cepATjFE"
+                                                        alt="Why Natural Materials Matter"
+                                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                                                <div
+                                                        class="absolute top-4 left-4 bg-white/90 px-3 py-1 rounded-sm flex items-center gap-2 shadow-sm">
+                                                        <span
+                                                                class="material-symbols-outlined text-sm text-primary">menu_book</span>
+                                                        <span
+                                                                class="font-label-caps text-[10px] uppercase tracking-widest text-primary">Guide</span>
+                                                </div>
+                                        </div>
+                                        <div class="p-8 flex flex-col items-start text-left">
+                                                <div
+                                                        class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-6">
+                                                        <span
+                                                                class="material-symbols-outlined text-primary">favorite</span>
+                                                </div>
+                                                <h3 class="font-headline-md text-2xl text-primary mb-4">Why Natural
+                                                        Materials Matter for Sleep</h3>
+                                                <p class="font-body-md text-on-surface-variant mb-8">Discover the
+                                                        benefits of natural, non-toxic materials for healthier,
+                                                        restorative sleep.</p>
+                                                <a href="#"
+                                                        class="font-button text-button uppercase tracking-widest text-tertiary hover:text-primary transition-colors mt-auto">READ
+                                                        GUIDE →</a>
+                                        </div>
+                                </div>
+                        </div>
+
+                        <!-- Footer Button -->
+                        <div class="flex justify-center">
+                                <a href="#"
+                                        class="inline-block bg-primary text-bone-white font-button text-button py-4 px-12 rounded hover:bg-secondary transition-all duration-300 uppercase tracking-widest shadow-md">
+                                        VIEW ALL GUIDES →
+                                </a>
+                        </div>
+                </div>
+        </section>
+        <footer
+                class="w-full pt-section-gap pb-8 dark:bg-inverse-surface mt-auto relative z-10 border-t border-outline-variant bg-deep-forest text-bone-white">
+                <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-16">
+                        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-gutter">
+                                <div class="flex flex-col gap-6">
+                                        <div class="w-32">
+                                                <img alt="INNATURE Logo"
+                                                        class="w-full h-auto object-contain brightness-0 invert"
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIqcD94ka2fNhjxkevlg5VaFjBVTGB2h8S81A1dTIw2ccfn-1ryPkYidAT8f8PICfgeHXop8ISM4ta1-QHZwJfIntR3yTUF8XbC62pW-q-sdW14Ep4u1MgLulmhsTbrUPFW5zcqn7eNgwK1q8f7Gx0eP81q49g5yLO_3sVm9jRESE-dGIO0rImIyK6T4va7M-Lpn3LqqeLc2wsQZ0lpftMxzrKPmhSwiYYwjbOri_Y2AUWXW5QfGWo3aJF5pMYcd45HL4">
+                                        </div>
+                                        <p class="font-body-md leading-relaxed text-bone-white"
+                                                data-stitch-orig-opacity="0">Handcrafting New Zealand's healthiest beds
+                                                since 1999. Using 100% natural materials for your pure rest.</p>
+                                        <div class="flex gap-4 text-bone-white">
+                                                <span
+                                                        class="material-symbols-outlined cursor-pointer hover:opacity-80">facebook</span>
+                                                <span
+                                                        class="material-symbols-outlined cursor-pointer hover:opacity-80">photo_camera</span>
+                                                <span
+                                                        class="material-symbols-outlined cursor-pointer hover:opacity-80">push_pin</span>
+                                        </div>
+                                </div>
+                                <div class="flex flex-col gap-4">
+                                        <h4
+                                                class="font-button text-button uppercase tracking-widest text-bone-white font-bold">
+                                                Shop Collections</h4>
+                                        <nav class="flex flex-col gap-2">
+                                                <a class="hover:text-primary transition-colors duration-200 text-bone-white font-bold"
+                                                        href="#">Organic Mattresses</a>
+                                                <a class="hover:text-primary transition-colors duration-200 text-bone-white font-bold"
+                                                        href="#">Slat Bed Bases</a>
+                                                <a class="hover:text-primary transition-colors duration-200 text-bone-white font-bold"
+                                                        href="#">Futon Sofa Beds</a>
+                                                <a class="hover:text-primary transition-colors duration-200 text-bone-white font-bold"
+                                                        href="#">Pillows</a>
+                                                <a class="hover:text-primary transition-colors duration-200 text-bone-white font-bold"
+                                                        href="#">Bedding</a>
+                                        </nav>
+                                </div>
+                                <div class="flex flex-col gap-4">
+                                        <h4
+                                                class="font-button text-button uppercase tracking-widest text-bone-white font-bold">
+                                                Service &amp; Support</h4>
+                                        <nav class="flex flex-col gap-2">
+                                                <a class="hover:text-primary transition-colors duration-200 text-bone-white font-bold"
+                                                        href="#">Sustainability</a>
+                                                <a class="hover:text-primary transition-colors duration-200 text-bone-white font-bold"
+                                                        href="#">Shipping &amp; Returns</a>
+                                                <a class="hover:text-primary transition-colors duration-200 text-bone-white font-bold"
+                                                        href="#">Contact Us</a>
+                                                <a class="hover:text-primary transition-colors duration-200 text-bone-white font-bold"
+                                                        href="#">Privacy Policy</a>
+                                                <a class="hover:text-primary transition-colors duration-200 text-bone-white font-bold"
+                                                        href="#">Terms of Service</a>
+                                                <a class="hover:text-primary transition-colors duration-200 text-bone-white font-bold"
+                                                        href="#">Sleep Consultation</a>
+                                        </nav>
+                                </div>
+                                <div class="flex flex-col gap-4">
+                                        <h4
+                                                class="font-button text-button uppercase tracking-widest text-bone-white font-bold">
+                                                Stay Connected</h4>
+                                        <p class="font-body-md text-bone-white">Join our community for healthy sleep
+                                                tips and exclusive offers.</p>
+                                        <div class="flex flex-col gap-2">
+                                                <input class="bg-surface-container-lowest border border-outline-variant px-4 py-2 rounded-sm focus:outline-none focus:border-primary text-body-md"
+                                                        placeholder="Email Address" type="email">
+                                                <button
+                                                        class="bg-primary-container text-on-primary font-button text-button py-2 px-6 rounded hover:bg-primary transition-colors uppercase tracking-widest">Join</button>
+                                        </div>
+                                </div>
+                        </div>
+                        <div
+                                class="mt-16 pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-6">
+                                <p class="font-body-md text-sm text-bone-white" data-stitch-orig-opacity="0">
+                                        Handcrafting New Zealand's healthiest beds since 1999. Using 100% natural
+                                        materials for your pure rest.</p>
+                                <div class="flex gap-4 text-bone-white">
+                                        <span class="font-label-caps text-xs">VISA</span>
+                                        <span class="font-label-caps text-xs">MASTERCARD</span>
+                                        <span class="font-label-caps text-xs">AMEX</span>
+                                        <span class="font-label-caps text-xs">AFTERPAY</span>
+                                </div>
+                        </div>
+                </div>
+        </footer>
+
+
+
+
+
+
+</body>
+
+</html>
